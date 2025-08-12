@@ -1,0 +1,86 @@
+<!-- Noir Rouge Clothing Brand Website -->
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Noir Rouge — Sportlich. Elegant.</title>
+  <meta name="description" content="Noir Rouge – Sportliche, elegante Streetwear für einen markanten Auftritt." />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --accent:#d60000;
+      --dark:#000000;
+      --light:#f5f5f5;
+      --muted:#cccccc;
+      --card:#111111;
+      font-family: 'Inter', sans-serif;
+    }
+    html,body{margin:0;background:var(--dark);color:var(--light);}
+    .container{max-width:1100px;margin:0 auto;padding:28px;}
+    header{display:flex;align-items:center;justify-content:space-between;padding:12px 0}
+    .logo{font-weight:700;font-size:1.6rem;color:var(--light);letter-spacing:1px}
+    .logo span{color:var(--accent)}
+    nav a{margin-left:18px;color:var(--muted);text-decoration:none;font-weight:500}
+    .hero{text-align:center;padding:80px 20px;}
+    .hero h1{font-size:2.8rem;margin-bottom:16px;}
+    .hero p{max-width:600px;margin:0 auto;color:var(--muted);line-height:1.6}
+    .btn{display:inline-block;margin-top:20px;padding:12px 24px;border-radius:30px;background:var(--accent);color:white;text-decoration:none;font-weight:600}
+    .products{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:24px;margin-top:40px}
+    .card{background:var(--card);border-radius:12px;padding:18px;text-align:center;box-shadow:0 4px 20px rgba(0,0,0,0.5)}
+    .card img{max-width:100%;border-radius:8px;margin-bottom:12px}
+    .card h3{margin:8px 0;color:var(--light)}
+    footer{margin-top:60px;padding:20px 0;text-align:center;color:var(--muted);font-size:0.9rem;border-top:1px solid #222}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo">Noir<span>Rouge</span></div>
+      <nav>
+        <a href="#shop">Shop</a>
+        <a href="#about">Über uns</a>
+        <a href="#contact">Kontakt</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <h1>Sportlich. Elegant. Noir Rouge.</h1>
+      <p>Exklusive Streetwear, inspiriert von urbanem Lifestyle und hochwertigem Design. Noir Rouge steht für Stärke, Stil und Selbstbewusstsein – tragbar im Alltag und auf der Straße.</p>
+      <a class="btn" href="#shop">Jetzt shoppen</a>
+    </section>
+
+    <section id="shop" class="products">
+      <div class="card">
+        <img src="https://via.placeholder.com/300x400/000000/d60000?text=Hoodie" alt="Noir Rouge Hoodie">
+        <h3>Signature Hoodie</h3>
+        <p style="color:var(--muted)">Premium Baumwolle, perfekter Schnitt</p>
+      </div>
+      <div class="card">
+        <img src="https://via.placeholder.com/300x400/000000/d60000?text=T-Shirt" alt="Noir Rouge T-Shirt">
+        <h3>Classic T-Shirt</h3>
+        <p style="color:var(--muted)">Schlicht, markant, hochwertig</p>
+      </div>
+      <div class="card">
+        <img src="https://via.placeholder.com/300x400/000000/d60000?text=Cap" alt="Noir Rouge Cap">
+        <h3>Logo Cap</h3>
+        <p style="color:var(--muted)">Minimalistischer Streetstyle</p>
+      </div>
+    </section>
+
+    <section id="about" style="margin-top:60px;text-align:center;max-width:800px;margin-left:auto;margin-right:auto;">
+      <h2>Über Noir Rouge</h2>
+      <p style="color:var(--muted);line-height:1.6;margin-top:12px">Unsere Marke kombiniert sportliche Schnitte mit edlen Materialien. Wir glauben an Qualität vor Quantität und setzen auf zeitloses Design mit markantem Wiedererkennungswert. Noir Rouge ist mehr als Mode – es ist eine Lebenseinstellung.</p>
+    </section>
+
+    <section id="contact" style="margin-top:60px;text-align:center;">
+      <h2>Kontakt</h2>
+      <p style="color:var(--muted)">Fragen oder Kooperationsanfragen? Schreib uns: <a href="mailto:info@noirrouge.com" style="color:var(--accent)">info@noirrouge.com</a></p>
+    </section>
+
+    <footer>
+      © 2025 Noir Rouge. Alle Rechte vorbehalten.
+    </footer>
+  </div>
+</body>
+</html>
